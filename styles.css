@@ -1,0 +1,469 @@
+/* Estilos Generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #764ba2;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Navegación */
+nav {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Contenido Principal */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+section {
+    background: white;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    color: #764ba2;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    color: #667eea;
+    font-size: 1.3rem;
+    margin: 1.5rem 0 1rem 0;
+}
+
+/* Parábola/Ejemplo Visual */
+.parabola {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1rem 0;
+}
+
+.ejemplo-visual {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.mini-red {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1rem 0;
+}
+
+.persona {
+    background: white;
+    color: #764ba2;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.persona:hover {
+    transform: scale(1.1);
+}
+
+/* Concept Cards */
+.concepto-card {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+
+.codigo-ejemplo {
+    background: #2d3748;
+    color: #e2e8f0;
+    padding: 1rem;
+    border-radius: 5px;
+    font-family: 'Courier New', monospace;
+    margin: 1rem 0;
+    overflow-x: auto;
+}
+
+/* Controles del Grafo */
+.controles-grafo {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Contenedor del Grafo SVG */
+.grafo-container {
+    background: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0;
+    overflow: auto;
+}
+
+#grafo-svg {
+    display: block;
+    margin: 0 auto;
+    min-height: 400px;
+}
+
+/* Información del Grafo */
+.informacion-grafo {
+    background: #edf2f7;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+
+.informacion-grafo span {
+    font-weight: bold;
+    color: #667eea;
+}
+
+/* Operaciones Demo */
+.operacion-demo {
+    background: #f8f9fa;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    border-left: 4px solid #28a745;
+}
+
+.btn-demo {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    margin: 0.5rem 0;
+}
+
+.resultado {
+    background: white;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 5px;
+    border-left: 4px solid #28a745;
+    min-height: 20px;
+    font-family: monospace;
+}
+
+/* Ejercicios */
+.ejercicio {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 10px;
+    border-left: 5px solid #ff6b6b;
+}
+
+.ejercicio-interactivo {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    border: 2px solid #e2e8f0;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close:hover {
+    color: #000;
+}
+
+/* Footer */
+footer {
+    background: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para SVG del grafo */
+.nodo {
+    fill: #667eea;
+    stroke: #764ba2;
+    stroke-width: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nodo:hover {
+    fill: #764ba2;
+    transform: scale(1.1);
+}
+
+.nodo-texto {
+    fill: white;
+    font-weight: bold;
+    font-size: 12px;
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+.arista {
+    stroke: #cbd5e0;
+    stroke-width: 2px;
+    transition: stroke 0.3s ease;
+}
+
+.arista:hover {
+    stroke: #667eea;
+    stroke-width: 3px;
+}
+
+.arista-dirigida {
+    fill: none;
+    stroke: #cbd5e0;
+    stroke-width: 2px;
+    marker-end: url(#arrowhead);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    main {
+        padding: 0 1rem;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+
+    .controles-grafo {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #grafo-svg {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+/* Animaciones adicionales */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Estados de interacción */
+.nodo-seleccionado {
+    fill: #f6ad55;
+    stroke: #ed8936;
+    stroke-width: 3px;
+}
+
+.arista-resaltada {
+    stroke: #f6ad55;
+    stroke-width: 4px;
+}
+
+/* Mensajes de feedback */
+.mensaje-exito {
+    background: #c6f6d5;
+    color: #22543d;
+    padding: 1rem;
+    border-radius: 5px;
+    border-left: 4px solid #48bb78;
+    margin: 0.5rem 0;
+}
+
+.mensaje-error {
+    background: #fed7d7;
+    color: #742a2a;
+    padding: 1rem;
+    border-radius: 5px;
+    border-left: 4px solid #f56565;
+    margin: 0.5rem 0;
+}
+
+.mensaje-info {
+    background: #bee3f8;
+    color: #2c5282;
+    padding: 1rem;
+    border-radius: 5px;
+    border-left: 4px solid #4299e1;
+    margin: 0.5rem 0;
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial de Grafos: Red Social</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🌐 Tutorial de Grafos: Una Aventura en Redes Sociales</h1>
+        <p>Aprende la estructura de datos de grafos a través de una red social</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#conceptos">Conceptos Básicos</a></li>
+            <li><a href="#visualizacion">Visualización</a></li>
+            <li><a href="#operaciones">Operaciones</a></li>
+            <li><a href="#ejercicios">Ejercicios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="introduccion">
+            <h2>📖 Introducción: ¿Qué es un Grafo?</h2>
+            <div class="parabola">
+                <h3>La Fábula de la Conexión</h3>
+                <p>Imagina una pequeña ciudad donde cada persona conoce a otras personas. Estas conexiones forman una red de amistades. Si dibujamos puntos para cada persona y líneas para cada amistad, ¡habremos creado un grafo!</p>
+
+                <div class="ejemplo-visual">
+                    <h4>Ejemplo: Nuestro Grupo de Amigos</h4>
+                    <div class="mini-red">
+                        <div class="persona">Ana</div>
+                        <div class="persona">Carlos</div>
+                        <div class="persona">María</div>
+                        <div class="persona">Pedro</div>
+                        <div class="persona">Laura</div>
+                    </div>
+                </div>
+
+                <p>En este ejemplo:</p>
+                <ul>
+                    <li><strong>Personas</strong> = Vértices o nodos</li>
+                    <li><strong>Amistades</strong> = Aristas o conexiones</li>
+                    <li><strong>Grupo completo</strong> = Grafo</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="conceptos">
+            <h2>🧠 Conceptos Básicos de Grafos</h2>
+
+            <div class="concepto-card">
+                <h3>📍 Vértices (Nodos)</h3>
+                <p>Son los puntos o entidades fundamentales del grafo. En nuestra red social, cada vértice representa una persona.</p>
+                <div class="codigo-ejemplo">
+                    <code>// Representando una persona como un vértice
+const persona = {
+    nombre: "Ana",
+    edad: 25,
+    intereses: ["música", "deportes"]
+};</code>
+                </div>
+            </div>
+
+            <div class="concepto-card">
+                <h3>🔗 Aristas (Conexiones)</h3>
+                <p>Son las relaciones entre los vértices. En nuestra red social, representan amistades o conexiones entre personas.</p>
+                <div class="codigo-ejemplo">
+                    <code>// Representando una amistad como una arista
+const amistad = {
+    persona1: "Ana",
+    persona2: "Carlos",
+    tipo: "amigos",
+    desde: "2023-01-15"
+};</code>
+                </div>
+            </div>
+
+            <div class="concepto-card">
+                <h3>🔄 Tipos de Grafos</h3>
+                <ul>
+                    <li><strong>Grafo No Dirigido:</strong> La amistad es recíproca (si Ana es amiga de Carlos, Carlos es amigo de Ana)</li>
+                    <li><strong>Grafo Dirigido:</strong> Las conexiones tienen una dirección (como seguidores en redes sociales)</li>
+                    <li><strong>Grafo Ponderado:</strong> Las conexiones tienen un peso (nivel de cercanía, frecuencia de interacción)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="visualizacion">
+            <h2>🎨 Visualización Interactiva</h2>
+
+            <div class="controles-grafo">
+                <button id="btn-agregar-nodo">➕ Agregar Persona</button>
+                <button id="btn-agregar-arista">🔗 Conectar Personas</button>
+                <button id="btn-limpiar">🗑️ Limpiar</button>
+                <button id="btn-ejemplo">📋 Cargar Ejemplo</button>
+            </div>
+
+            <div class="grafo-container">
+                <svg id="grafo-svg" width="800" height="400"></svg>
+            </div>
+
+            <div class="informacion-grafo">
+                <h3>Información del Grafo:</h3>
+                <p>Nodos: <span id="contador-nodos">0</span></p>
+                <p>Conexiones: <span id="contador-aristas">0</span></p>
+                <p>Densidad: <span id="densidad">0%</span></p>
+            </div>
+        </section>
+
+        <section id="operaciones">
+            <h2>⚙️ Operaciones Básicas</h2>
+
+            <div class="operacion-demo">
+                <h3>1. Agregar Vértice</h3>
+                <button class="btn-demo" onclick="demoAgregarVertice()">Agregar "Sofía"</button>
+                <div class="resultado" id="resultado-agregar"></div>
+            </div>
+
+            <div class="operacion-demo">
+                <h3>2. Agregar Arista</h3>
+                <button class="btn-demo" onclick="demoAgregarArista()">Conectar "Ana" con "Sofía"</button>
+                <div class="resultado" id="resultado-arista"></div>
+            </div>
+
+            <div class="operacion-demo">
+                <h3>3. Recorrido BFS (Búsqueda en Amplitud)</h3>
+                <button class="btn-demo" onclick="demoBFS()">Encontrar amigos de "Ana"</button>
+                <div class="resultado" id="resultado-bfs"></div>
+            </div>
+
+            <div class="operacion-demo">
+                <h3>4. Recorrido DFS (Búsqueda en Profundidad)</h3>
+                <button class="btn-demo" onclick="demoDFS()">Explorar red desde "Ana"</button>
+                <div class="resultado" id="resultado-dfs"></div>
+            </div>
+        </section>
+
+        <section id="ejercicios">
+            <h2>🎯 Ejercicios Prácticos</h2>
+
+            <div class="ejercicio">
+                <h3>Ejercicio 1: Los Seis Grados de Separación</h3>
+                <p>Encuentra el camino más corto entre dos personas en la red. ¿Puedes conectar a cualquier persona con cualquier otra en 6 pasos o menos?</p>
+                <div class="ejercicio-interactivo">
+                    <input type="text" id="origen" placeholder="Persona de origen">
+                    <input type="text" id="destino" placeholder="Persona de destino">
+                    <button onclick="encontrarCamino()">🔍 Encontrar Camino</button>
+                    <div id="resultado-camino"></div>
+                </div>
+            </div>
+
+            <div class="ejercicio">
+                <h3>Ejercicio 2: Detectar Círculos de Amigos</h3>
+                <p>Encuentra grupos de personas que todos se conocen entre sí (cliques en teoría de grafos).</p>
+                <button onclick="encontrarClique()">🔍 Encontrar Círculo</button>
+                <div id="resultado-clique"></div>
+            </div>
+
+            <div class="ejercicio">
+                <h3>Ejercicio 3: Influencer en la Red</h3>
+                <p>¿Quién tiene más conexiones en la red? Encuentra el nodo con mayor grado.</p>
+                <button onclick="encontrarInfluencer()">🌟 Encontrar Influencer</button>
+                <div id="resultado-influencer"></div>
+            </div>
+        </section>
+
+        <section id="conclusion">
+            <h2>🎉 Conclusión</h2>
+            <p>¡Felicidades! Ahora entiendes los conceptos básicos de los grafos a través de una red social. Los grafos son estructuras de datos fundamentales que se usan en:</p>
+            <ul>
+                <li>Redes sociales (Facebook, Instagram, LinkedIn)</li>
+                <li>Sistemas de navegación (Google Maps)</li>
+                <li>Algoritmos de recomendación (Netflix, Amazon)</li>
+                <li>Análisis de redes (cibernética, biología)</li>
+                <li>Videojuegos (paths, NPCs)</li>
+            </ul>
+            <p>Los grafos son una herramienta poderosa para modelar relaciones y conexiones en el mundo real.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created with ❤️ para aprender grafos de manera divertida e interactiva</p>
+    </footer>
+
+    <div class="modal" id="modal-form">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal()">&times;</span>
+            <h3 id="modal-title">Formulario</h3>
+            <form id="grafo-form">
+                <div id="form-fields"></div>
+                <button type="submit">Aceptar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
